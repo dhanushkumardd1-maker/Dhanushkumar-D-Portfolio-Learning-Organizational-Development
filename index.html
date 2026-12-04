@@ -664,6 +664,63 @@ nav a:hover {transform:translateY(-2px);}
   }
 }
 
+
+/* Mobile navigation: keep Approach, Journey, Projects and Skills visible */
+@media (max-width:640px) {
+  nav {
+    overflow:visible !important;
+    padding:0 0 7px !important;
+  }
+  nav .wrap {
+    height:auto !important;
+    min-height:unset !important;
+    padding-top:9px !important;
+    padding-bottom:2px !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    justify-content:flex-start !important;
+    gap:7px !important;
+  }
+  nav b.brand {
+    display:flex !important;
+    width:100%;
+    font-size:1rem !important;
+    line-height:1.25;
+  }
+  nav .wrap > div {
+    display:flex !important;
+    width:100% !important;
+    max-width:100%;
+    gap:clamp(12px,4vw,20px) !important;
+    align-items:center !important;
+    justify-content:flex-start !important;
+    overflow-x:auto !important;
+    overflow-y:hidden !important;
+    white-space:nowrap !important;
+    padding:3px 0 7px !important;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+  }
+  nav .wrap > div::-webkit-scrollbar {display:none;}
+  nav .l {
+    display:inline-flex !important;
+    flex:0 0 auto !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    font-size:12px !important;
+    line-height:1.4;
+    padding:5px 0 !important;
+  }
+  nav .go {
+    display:inline-flex !important;
+    flex:0 0 auto !important;
+    margin-left:auto;
+    font-size:12px !important;
+    padding:6px 12px !important;
+  }
+}
+
 </style>
 </head>
 <body>
